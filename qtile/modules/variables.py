@@ -102,6 +102,10 @@ keychord_z_dic = {
     'command': 'firefox',
     'description': 'Run web browser',
   },
+  'd': {
+    'command': 'meld',
+    'description': 'Run diff tool',
+  },
   'm': {
     'command': 'thunderbird',
     'description': 'Run mailer',

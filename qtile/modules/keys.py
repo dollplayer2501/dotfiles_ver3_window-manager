@@ -145,6 +145,7 @@ keys = [
       # Terminal
       Key([], 't', lazy.spawn(keychord_z_dic['t']['command']), desc = keychord_z_dic['t']['description']),
       #
+      Key([], 'd', lazy.spawn(keychord_z_dic['d']['command']), desc = keychord_z_dic['d']['description']),
       Key([], 'n', lazy.spawn(keychord_z_dic['n']['command']), desc = keychord_z_dic['n']['description']),
       Key([], 's', lazy.spawn(keychord_z_dic['s']['command']), desc = keychord_z_dic['s']['description']),
       Key([], 'z', lazy.spawn(keychord_z_dic['z']['command']), desc = keychord_z_dic['z']['description']),
