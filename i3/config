@@ -381,6 +381,10 @@ for_window [class="urxvt"] border pixel 1
 # set position of floating window
 #for_window [class=".*"] move position center
 
+
+for_window [class="vlc"] floating enable
+
+
 #############################################
 # autostart applications/services on login: #
 #############################################
