@@ -195,7 +195,7 @@ bindsym $mod+Shift+c reload
 bindsym $mod+Shift+r restart
 
 # keybinding in fancy rofi (automated):
-bindsym F1 exec --no-startup-id ~/.config/i3/scripts/keyhint-2
+bindsym $mod+F1 exec --no-startup-id ~/.config/i3/scripts/keyhint-2
 # alternative
 # keybinding list in editor:
 # bindsym $mod+F1 exec --no-startup-id xed ~/.config/i3/keybindings
@@ -319,12 +319,12 @@ bindsym $mod+Shift+p exec --no-startup-id ~/.config/i3/scripts/power-profiles
 
 # Define names for default workspaces for which we configure key bindings later on.
 # We use variables to avoid repeating the names in multiple places.
-set $ws1 "1:1"
-set $ws2 "2:2"
-set $ws3 "3:3"
-set $ws4 "4:4"
-set $ws5 "5:5"
-set $ws6 "6"
+set $ws1 "1:1.terminal"
+set $ws2 "2:2.code"
+set $ws3 "3:3.web"
+set $ws4 "4:4.filer"
+set $ws5 "5:5.mailer"
+set $ws6 "6:6.password"
 set $ws7 "7"
 set $ws8 "8"
 set $ws9 "9"
@@ -340,18 +340,19 @@ set $ws10 "10"
 #workspace $ws5 output HDMI-0
 
 # bind program to workspace and focus to them on startup:
-## assign [class="kitty"] $ws1
-assign [class="(?i)firefox"] $ws2
-assign [class="Thunar"] $ws3
-assign [class="thunderbird"] $ws4
-assign [class="TelegramDesktop"] $ws5
+assign [class="kitty"] $ws1
+assign [class="code-oss"] $ws2
+assign [class="(?i)firefox"] $ws3
+assign [class="Thunar"] $ws4
+assign [class="org.mozilla.Thunderbird"] $ws5
+assign [class="KeePassXC"] $ws6
 
 # automatic set focus new window if it opens on another workspace than the current:
-## for_window [class=kitty] focus
+for_window [class=kitty] focus
 for_window [class=(?i)firefox] focus
 for_window [class=Thunar] focus
-for_window [class=Thunderbird] focus
-for_window [class=TelegramDesktop] focus
+for_window [class=org.mozilla.Thunderbird] focus
+for_window [class=KeePassXC] focus
 
 ##################
 # floating rules #
@@ -382,6 +383,8 @@ for_window [class="urxvt"] border pixel 1
 #for_window [class=".*"] move position center
 
 
+for_window [class="feh"] floating enable
+for_window [class="Nwg-look"] floating enable
 for_window [class="vlc"] floating enable
 
 

@@ -5,4 +5,4 @@
 - Using Qtile alongside this i3wm setup is not supported or intended in any way.
 - This is what’s known as a "commemorative post."
 
-<img src="./2026-12-07_12-39-30.png" width="500">
+<img src="./2026-12-11_14-20-35.png" width="500">
